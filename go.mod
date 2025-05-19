@@ -16,7 +16,7 @@ require (
 	github.com/drone/envsubst v1.0.3
 	github.com/fsnotify/fsnotify v1.9.0
 	github.com/goexl/env v0.0.2
-	github.com/goexl/exception v0.0.3
+	github.com/goexl/exception v0.0.4
 	github.com/goexl/log v0.0.9
 	github.com/goexl/mengpo v0.2.6
 	github.com/goexl/structer v0.1.9
